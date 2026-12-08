@@ -1,0 +1,23 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# Generated audio previews (keep .gitkeep)
+recordings/*.wav
+
+# Optional local user emotion overrides & logs
+dataset/emotion_config.json
+*.log
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
