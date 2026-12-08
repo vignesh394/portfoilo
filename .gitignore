@@ -10,8 +10,13 @@ __pycache__/
 .pytest_cache/
 .mypy_cache/
 
-# Generated audio previews (keep .gitkeep)
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Raw audio archives and generated preview WAVs (keep .gitkeep)
+*.zip
 recordings/*.wav
+dataset/ravdess_raw/
 
 # Optional local user emotion overrides & logs
 dataset/emotion_config.json
